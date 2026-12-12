@@ -1,0 +1,35 @@
+{
+  "name": "nexus-launcher",
+  "productName": "Nexus Launcher",
+  "version": "0.4.0",
+  "description": "Lanceur de jeux universel pour Windows : Steam, Epic, jeux PC et émulateurs en boîtes 3D (Electron + React + Three.js)",
+  "main": "electron/main.cjs",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "start": "electron .",
+    "test": "node --test tests/",
+    "package": "vite build && node scripts/package.mjs",
+    "selftest": "electron ."
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0",
+    "@electron/packager": "^20.3.1",
+    "@vitejs/plugin-react": "^6.3.1",
+    "electron": "^44.10.2",
+    "vite": "^8.4.2"
+  },
+  "author": "MCSung12",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MCSung12/nexus-launcher.git"
+  },
+  "homepage": "https://github.com/MCSung12/nexus-launcher"
+}
